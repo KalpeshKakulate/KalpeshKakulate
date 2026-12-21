@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Kalpesh Kakulate 👋
 
-<!--
-**KalpeshKakulate/KalpeshKakulate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python Developer | B.Sc. IT Graduate
 
-Here are some ideas to get you started:
+📍 Pune, Maharashtra, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Sc. Information Technology Graduate.
+- 🐍 Currently learning Python Programming.
+- 📊 Interested in Data Analytics and Data Science.
+- 💡 Passionate about learning new technologies.
+- 🚀 Building practical projects to improve my skills.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Database:** MySQL, SQL
+- **Tools:** VS Code, Git, GitHub
+- **Currently Exploring:** Excel, Power BI, Data Analytics
+
+## 🎯 My Goals
+
+- Improve my Python programming skills.
+- Learn Data Analytics and Data Science.
+- Build real-world projects.
+- Start my career in the IT industry.
+
+## 📫 Connect With Me
+
+- GitHub: [@KalpeshKakulate](https://github.com/KalpeshKakulate)
+
+---
+⭐ Thanks for visiting my profile!
